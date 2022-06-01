@@ -2,7 +2,7 @@ Welcome to the sipbs-compbiol.github.io wiki!
 
 This wiki is a resource for group members who want to edit the group webpages. Please see the sidebar for an index.
 
-## How is the website published and organised (and why)?
+## How is the website published and organised (and why)?
 
 The website is written using [`Minimal Mistakes`](https://mmistakes.github.io/minimal-mistakes/), a theme for [`Jekyll`](https://jekyllrb.com/).
 
